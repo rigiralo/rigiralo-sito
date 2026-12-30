@@ -1,0 +1,21 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "L55QH9M9K8.it.rigiralo.app"
+        ],
+        "components": [
+          {
+            "/": "/annuncio/*",
+            "comment": "Annunci condivisi"
+          },
+          {
+            "/": "/annuncio",
+            "comment": "Annunci condivisi"
+          }
+        ]
+      }
+    ]
+  }
+}

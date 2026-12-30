@@ -1,0 +1,11 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "it.rigiralo.app",
+      "sha256_cert_fingerprints":
+        ["22:73:22:5A:3B:90:75:7E:A3:7F:12:B9:6C:99:FE:77:69:E1:44:45:B9:55:12:30:35:00:89:7C:71:F1:0E:41"]
+    }
+  }
+]
